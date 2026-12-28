@@ -1,0 +1,35 @@
+# Unity recreates these by itself
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Finished apps: build them with the menu WildGuess > Build for Mac
+/[Bb]uild/
+/[Bb]uilds/
+
+# Project files that Unity writes for code editors
+*.csproj
+*.sln
+*.slnx
+/.vscode/
+/.idea/
+/.vs/
+
+# Leftovers
+.DS_Store
+__pycache__/
+*.pyc
+*.blend1
+*.log
+
+# Never put passwords or keys into git
+.env
+.env.*
+*.pem
+*.keystore

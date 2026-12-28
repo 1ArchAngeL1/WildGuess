@@ -1,0 +1,53 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="Game.uss" />
+    <ui:VisualElement name="root" picking-mode="Ignore" class="root">
+        <ui:VisualElement name="scope" picking-mode="Ignore" class="cover hidden"><ui:VisualElement name="scope-art" picking-mode="Ignore" class="cover" /><ui:Label name="study" class="study" /><ui:VisualElement name="study-bar" class="study-bar"><ui:VisualElement name="study-fill" class="study-fill" /></ui:VisualElement><ui:Label name="zoom" class="zoom" /></ui:VisualElement>
+        <ui:VisualElement name="sight" picking-mode="Ignore" class="cover hidden"><ui:VisualElement name="sight-art" picking-mode="Ignore" class="cover" /><ui:Label name="sight-zoom" class="sight-zoom" /><ui:Label name="sight-note" class="sight-note" /><ui:VisualElement class="lungs"><ui:VisualElement name="lungs-fill" class="lungs-fill" /></ui:VisualElement></ui:VisualElement>
+        <ui:VisualElement name="hud" picking-mode="Ignore" class="cover hidden">
+            <ui:VisualElement name="tags" picking-mode="Ignore" class="cover" />
+            <ui:VisualElement name="carried" picking-mode="Ignore" class="carried hidden"><ui:Label name="carried-text" /></ui:VisualElement>
+            <ui:VisualElement name="splat-rest" picking-mode="Ignore" class="cover hidden" /><ui:VisualElement name="splat" picking-mode="Ignore" class="cover hidden" />
+            <ui:VisualElement class="top" picking-mode="Ignore"><ui:Label name="role" class="role" /><ui:Label name="time" class="time" /><ui:Label name="count" class="count" /></ui:VisualElement>
+            <ui:VisualElement name="feed" picking-mode="Ignore" class="feed" />
+            <ui:VisualElement name="intro" picking-mode="Ignore" class="intro hidden"><ui:Label name="intro-title" class="intro-title" /><ui:Label name="intro-text" class="intro-text" /></ui:VisualElement>
+            <ui:VisualElement name="leap" picking-mode="Ignore" class="leap hidden"><ui:VisualElement class="leap-dot" /></ui:VisualElement>
+            <ui:VisualElement name="cross" picking-mode="Ignore" class="cross"><ui:VisualElement class="dot" /></ui:VisualElement>
+            <ui:VisualElement name="mark" picking-mode="Ignore" class="mark hidden" />
+            <ui:VisualElement name="prompt" picking-mode="Ignore" class="prompt hidden"><ui:VisualElement class="prompt-row" picking-mode="Ignore"><ui:Label text="E" class="key" /><ui:Label name="prompt-text" class="prompt-text" /></ui:VisualElement><ui:VisualElement name="hold" class="hold hidden"><ui:VisualElement name="hold-fill" class="hold-fill" /></ui:VisualElement></ui:VisualElement>
+            <ui:VisualElement name="weapon" picking-mode="Ignore" class="weapon"><ui:Label name="weapon-name" class="weapon-name" /><ui:VisualElement class="ammo-row"><ui:VisualElement name="shells" class="shells" /><ui:Label name="clip" class="clip hidden" /><ui:Label name="reserve" class="reserve" /></ui:VisualElement></ui:VisualElement>
+            <ui:Label name="alert" picking-mode="Ignore" class="alert hidden" />
+            <ui:VisualElement name="stamina" picking-mode="Ignore" class="stamina hidden"><ui:VisualElement name="stamina-fill" class="stamina-fill" /></ui:VisualElement>
+            <ui:VisualElement name="kit" picking-mode="Ignore" class="kit" />
+            <ui:VisualElement name="keys" picking-mode="Ignore" class="keys" />
+        </ui:VisualElement>
+        <ui:VisualElement name="blind" picking-mode="Ignore" class="cover blind hidden"><ui:Label text="The monkeys are getting away" class="blind-title" /><ui:Label name="blind-time" class="blind-time" /><ui:Label name="blind-text" class="blind-text" /></ui:VisualElement>
+        <ui:VisualElement name="results" picking-mode="Ignore" class="cover results hidden"><ui:Label name="result-title" class="result-title" /><ui:Label name="result-text" class="result-text" /></ui:VisualElement>
+        <ui:VisualElement name="menu" picking-mode="Ignore" class="cover menu">
+            <ui:VisualElement name="shade" picking-mode="Ignore" class="cover" />
+            <ui:VisualElement class="head" picking-mode="Ignore"><ui:Label text="WildGuess" class="title" /><ui:Label text="One of these monkeys is your friend." class="tag" /><ui:Label name="version" class="version" /></ui:VisualElement>
+            <ui:VisualElement class="folder" picking-mode="Ignore">
+                <ui:VisualElement name="nav" class="nav" picking-mode="Ignore" />
+                <ui:VisualElement class="sheet">
+                    <ui:VisualElement name="page-play" class="page hidden">
+                        <ui:TextField name="name" label="Your name" max-length="16" class="field" />
+                        <ui:Button name="find" text="Find a game" class="btn primary" />
+                        <ui:Label name="status" class="status" />
+                        <ui:Label text="With friends" class="section" />
+                        <ui:Button name="host" text="Host a game" class="btn" />
+                        <ui:VisualElement class="join-row"><ui:TextField name="code" label="A friend's game code" max-length="12" class="field grow code-field" /><ui:Button name="join" text="Join" class="btn join" /></ui:VisualElement>
+                        <ui:Label text="On your own, against bots" class="section" />
+                        <ui:VisualElement class="two"><ui:Button name="practice-hunter" text="As a hunter" class="btn half" /><ui:Button name="practice-monkey" text="As a monkey" class="btn half" /></ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="page-lobby" class="page hidden">
+                        <ui:VisualElement name="code-card" class="code-card hidden"><ui:VisualElement class="code-side"><ui:Label name="code-about" class="code-about" /><ui:Label name="code-text" class="code-text" /></ui:VisualElement><ui:Button name="code-copy" text="Copy" class="btn join" /></ui:VisualElement><ui:Label name="lobby-address" class="lobby-address" /><ui:VisualElement name="players" class="players" />
+                        <ui:Label text="Tonight's rules" class="section" /><ui:Label name="lobby-rules" class="lobby-rules" /><ui:Label name="lobby-note" class="status" /><ui:Button name="start" text="Start the hunt" class="btn primary" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="page-setup" class="page hidden"><ui:Label name="setup-note" class="note" /><ui:ScrollView name="setup-rows" class="rows" /><ui:Button name="setup-reset" text="Back to the normal rules" class="btn quiet" /></ui:VisualElement>
+                    <ui:VisualElement name="page-settings" class="page hidden"><ui:ScrollView name="settings-rows" class="rows" /><ui:Button name="settings-reset" text="Reset all settings" class="btn quiet" /></ui:VisualElement>
+                    <ui:VisualElement name="page-how" class="page hidden"><ui:VisualElement name="how" class="how" /></ui:VisualElement>
+                    <ui:VisualElement name="page-story" class="page story hidden"><ui:Label text="Laboratory 07, last entry" class="story-title" /><ui:Label name="story-text" class="story-text" /><ui:Label text="Escaped" class="stamp" picking-mode="Ignore" /></ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
